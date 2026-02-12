@@ -1,6 +1,6 @@
 "use client";
 
-import { useFormState, useFormStatus } from "react-dom";
+import { useFormStatus } from "react-dom";
 import Image from "next/image";
 import { Bot, Loader2, UploadCloud, Lightbulb, Component, Code } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -13,7 +13,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { getAiSuggestions } from "./actions";
 import { CodeBlock } from "@/components/code-block";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ChangeEvent, useState } from "react";
+import { useActionState, ChangeEvent, useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 
 function SubmitButton() {
@@ -41,7 +41,7 @@ export default function AiStylistPage() {
     const [imageAsDataUri, setImageAsDataUri] = useState<string>("");
 
     const initialState = { message: "", suggestions: null, error: false };
-    const [state, formAction] = useFormState(getAiSuggestions, initialState);
+    const [state, formAction] = useActionState(getAiSuggestions, initialState);
     
     const handleImageChange = (e: ChangeEvent<HTMLInputElement>) => {
         const file = e.target.files?.[0];
