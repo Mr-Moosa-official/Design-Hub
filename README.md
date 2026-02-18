@@ -172,4 +172,4 @@ SaaS product teams
 
 This is a NextJS starter which is made in in Firebase Studio.
 
-To get started, take a look at src/app/page.tsx.
+To get started, take a look  at src/app/page.tsx.
