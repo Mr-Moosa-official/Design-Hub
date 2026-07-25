@@ -1,16 +1,16 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { Suspense, useMemo, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { components, ComponentData } from "@/lib/data";
+import { components } from "@/lib/data";
 import { Button } from "@/components/ui/button";
 
-export default function ComponentsPage() {
+function ComponentsContent() {
   const searchParams = useSearchParams();
   const [searchTerm, setSearchTerm] = useState("");
   const initialCategory = searchParams.get("category") || "All";
@@ -25,7 +25,7 @@ export default function ComponentsPage() {
       const matchesSearch =
         component.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
         component.description.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        component.tags.some(tag => tag.toLowerCase().includes(searchTerm.toLowerCase()));
+        component.tags.some((tag) => tag.toLowerCase().includes(searchTerm.toLowerCase()));
       return matchesCategory && matchesSearch;
     });
   }, [searchTerm, selectedCategory]);
@@ -92,5 +92,13 @@ export default function ComponentsPage() {
         </div>
       )}
     </div>
+  );
+}
+
+export default function ComponentsPage() {
+  return (
+    <Suspense fallback={<div className="py-16 text-center">Loading components...</div>}>
+      <ComponentsContent />
+    </Suspense>
   );
 }
