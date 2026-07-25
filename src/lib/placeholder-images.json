@@ -1,0 +1,118 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-1",
+      "description": "Avatar for Sarah Lee",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc3MDg1NDQ1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-2",
+      "description": "Avatar for John Doe",
+      "imageUrl": "https://images.unsplash.com/photo-1636377985931-898218afd306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzA4NDk1Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "user-3",
+      "description": "Avatar for Maria Garcia",
+      "imageUrl": "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzcwODYyMjEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "user-4",
+      "description": "Avatar for David Smith",
+      "imageUrl": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc3MDg2MjI1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "user-5",
+      "description": "Avatar for Emily White",
+      "imageUrl": "https://images.unsplash.com/photo-1501644898242-cfea317d7faf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMG5hdHVyZXxlbnwwfHx8fDE3NzA5MDg2MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman nature"
+    },
+    {
+      "id": "user-6",
+      "description": "Avatar for Michael Brown",
+      "imageUrl": "https://images.unsplash.com/photo-1714063388968-d33095d2f542?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBvdXRkb29yfGVufDB8fHx8MTc3MDkyMTE3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man outdoor"
+    },
+    {
+      "id": "project-1",
+      "description": "Screenshot of FinTech Dashboard project",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXNoYm9hcmQlMjB1aXxlbnwwfHx8fDE3NzA5MjI0ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard ui"
+    },
+    {
+      "id": "project-2",
+      "description": "Screenshot of E-commerce Store project",
+      "imageUrl": "https://images.unsplash.com/photo-1682778418889-4be65dce59a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3ZWJzaXRlJTIwc2hvcHBpbmd8ZW58MHx8fHwxNzcwODQ0MDg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "website shopping"
+    },
+    {
+      "id": "project-3",
+      "description": "Screenshot of SaaS Platform project",
+      "imageUrl": "https://images.unsplash.com/photo-1761223976378-54f7a5769934?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpbnRlcmZhY2UlMjBhbmFseXRpY3N8ZW58MHx8fHwxNzcwOTI4MTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "interface analytics"
+    },
+    {
+      "id": "project-4",
+      "description": "Screenshot of Mobile App project",
+      "imageUrl": "https://images.unsplash.com/photo-1551650975-87deedd944c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzcwODczOTgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "component-button",
+      "description": "Preview image for Button component",
+      "imageUrl": "https://images.unsplash.com/photo-1689267166710-3875ccf73d64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx1aSUyMGJ1dHRvbnxlbnwwfHx8fDE3NzA5MjgxNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ui button"
+    },
+    {
+      "id": "component-card",
+      "description": "Preview image for Card component",
+      "imageUrl": "https://images.unsplash.com/photo-1616486542730-4514d4780ea9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx1aSUyMGNhcmR8ZW58MHx8fHwxNzcwOTI4MTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ui card"
+    },
+    {
+      "id": "component-modal",
+      "description": "Preview image for Modal component",
+      "imageUrl": "https://picsum.photos/seed/compModal/800/450",
+      "imageHint": "ui modal"
+    },
+    {
+      "id": "component-input",
+      "description": "Preview image for Input component",
+      "imageUrl": "https://images.unsplash.com/photo-1770031079091-c6356e82ea9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx1aSUyMGZvcm18ZW58MHx8fHwxNzcwOTI4MTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ui form"
+    },
+    {
+      "id": "component-alert",
+      "description": "Preview image for Alert component",
+      "imageUrl": "https://images.unsplash.com/photo-1767449441925-737379bc2c4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1aSUyMG5vdGlmaWNhdGlvbnxlbnwwfHx8fDE3NzA5MjgxNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ui notification"
+    },
+    {
+      "id": "guide-1",
+      "description": "Image for getting started guide",
+      "imageUrl": "https://images.unsplash.com/photo-1615494937408-7f4e41bf45d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb2RlJTIwc2NyZWVufGVufDB8fHx8MTc3MDg0NTY2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "guide-2",
+      "description": "Image for theming guide",
+      "imageUrl": "https://images.unsplash.com/photo-1581079949099-ea95c980d186?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2xvciUyMHBhbGV0dGV8ZW58MHx8fHwxNzcwODE3NTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "color palette"
+    },
+    {
+      "id": "guide-3",
+      "description": "Image for accessibility guide",
+      "imageUrl": "https://images.unsplash.com/photo-1559028012-481c04fa702d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dXNlciUyMGludGVyZmFjZXxlbnwwfHx8fDE3NzA4ODI1ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "user interface"
+    },
+    {
+      "id": "ai-stylist-placeholder",
+      "description": "Placeholder image for AI Stylist uploader",
+      "imageUrl": "https://images.unsplash.com/photo-1498262257252-c282316270bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMGRlc2lnbnxlbnwwfHx8fDE3NzA5MjM5NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract design"
+    }
+  ]
+}
