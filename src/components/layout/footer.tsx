@@ -64,7 +64,16 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} DesignHub. All rights reserved.</p>
+          <p className="mb-3">&copy; {new Date().getFullYear()} DesignHub. All rights reserved.</p>
+          <a
+            href="https://github.com/Mr-Moosa-official"
+            target="_blank"
+            rel="noreferrer noopener"
+            className="inline-flex items-center justify-center gap-2 rounded-full border border-muted-foreground/20 bg-muted/5 px-3 py-2 text-xs text-muted-foreground shadow-sm transition-colors hover:border-primary hover:text-primary"
+          >
+            <img src="/made-by-mr-moosa.svg" alt="Made by Mr. Moosa" className="h-6 w-6 rounded-full bg-black" />
+            <span>made by Mr. Moosa</span>
+          </a>
         </div>
       </div>
     </footer>
