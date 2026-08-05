@@ -4,6 +4,15 @@ Design Hub is a modern, developer-focused design system platform that provides a
 
 It combines live component previews, structured documentation, and intelligent recommendations into a scalable design ecosystem.
 
+## 🌐 Live Demo
+
+This app is live and ready to explore.
+
+- Live app: https://design-hub-7d4o.vercel.app
+- GitHub repository: https://github.com/Mr-Moosa-official/Design-Hub.git
+
+This project is presented as a polished, recruiter-friendly AI design system showcase featuring interactive component previews, structured documentation, and modern frontend workflows.
+
 🚀 Core Features
 🧩 Component Library
 
@@ -168,8 +177,10 @@ SaaS product teams
 
 🔗 Repository
 
-👉 https://github.com/Mr-Moosa-official/Design-Hub.git
+👉 GitHub: https://github.com/Mr-Moosa-official/Design-Hub.git
 
-This is a NextJS starter which is made in in Firebase Studio.
+👉 Live Demo: https://design-hub-7d4o.vercel.app
 
-To get started, take a look  at src/app/page.tsx.
+This is a Next.js project designed to showcase an open-source design system with live previews, documentation, and AI-powered suggestions.
+
+To get started, take a look at src/app/page.tsx.

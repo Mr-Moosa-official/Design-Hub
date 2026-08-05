@@ -7,7 +7,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "DesignHub - The Open Source Design System",
-  description: "An interactive reference app for a modern, open-source design system.",
+  description: "A live, recruiter-friendly interactive reference app for a modern, open-source design system.",
 };
 
 export default function RootLayout({

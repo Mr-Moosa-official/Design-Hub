@@ -47,19 +47,29 @@ export default function Home() {
       <section className="w-full py-20 md:py-32 lg:py-40 bg-card">
         <div className="container px-4 md:px-6 text-center">
           <Badge variant="outline" className="mb-4">
-            Now with AI-Powered Suggestions
+            Live Demo • AI Design System • Open Source
           </Badge>
           <h1 className="text-4xl font-headline font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl">
             Build Better, Faster with DesignHub
           </h1>
           <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl mt-6">
             A modern, interactive reference app showcasing an open-source design system.
-            Everything you need to create beautiful and consistent user experiences.
+            Everything you need to create beautiful, consistent, and recruiter-friendly user experiences.
           </p>
-          <div className="mt-8 flex justify-center gap-4">
+          <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Button asChild size="lg">
               <Link href="/components">
                 Explore Components <ArrowRight className="ml-2 size-5" />
+              </Link>
+            </Button>
+            <Button asChild size="lg" variant="secondary">
+              <Link href="https://design-hub-7d4o.vercel.app" target="_blank" rel="noreferrer">
+                View Live Demo <ArrowRight className="ml-2 size-5" />
+              </Link>
+            </Button>
+            <Button asChild size="lg" variant="secondary">
+              <Link href="https://github.com/Mr-Moosa-official/Design-Hub" target="_blank" rel="noreferrer">
+                View GitHub Repo <ArrowRight className="ml-2 size-5" />
               </Link>
             </Button>
             <Button asChild size="lg" variant="secondary">
